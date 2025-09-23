@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M.P Electrical Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      
+      <!-- Navbar Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="shop.html">Shopping</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="cart.html" class="cart"> 🛒 <span id="cart-count">0</span></a></li>
+        <li class="search-box">
+          <input type="text" placeholder="Search...">
+          <button>Search</button>
+        </li>
+      </ul>
+
+      <!-- Hamburger Button -->
+      <div class="menu-btn" id="menuBtn">☰</div>
+      <h1>mp elactrical store</h1>
+    </nav>
+    <!-- Marquee Section -->
+    <div class="marque">
+      <marquee behavior="scroll" direction="left">
+        <img src="img/dd.jpg" alt="ss" width="1000" height="500">
+        <img src="img/HEAD.png" alt="ss" width="1000" height="500">
+        <img src="img/OIP.webp" alt="ss" width="1000" height="500">
+        <img src="img/image.png" alt="ss" width="1000" height="500">
+      </marquee>
+    </div>
+  </header>
+  <!-- Products -->
+  <main>
+    <section class="products">
+      <div class="card">
+        <img src="img/acer laptop.jpg" alt="Laptop">
+        <h3>Acer Laptop</h3>
+        <p>₹50,000</p>
+        <button onclick="addToCart('Acer Laptop', 50000)">Add to Cart</button>
+        <a href="laptop.html" class="buy-btn">BUY NOW</a>
+      </div>
+
+      <div class="card">
+        <img src="img/any headphones/boat rockerz.webp" alt="Headphone">
+        <h3>Boat Headphone</h3>
+        <p>₹3,000</p>
+        <button onclick="addToCart('Boat Headphone', 3000)">Add to Cart</button>
+        <a href="headphone.html" class="buy-btn">More</a>
+      </div>
+
+      <div class="card">
+        <img src="img/phone/galaxya155g.webp" alt="Phone">
+        <h3>Galaxy A15</h3>
+        <p>₹20,000</p>
+        <button onclick="addToCart('Galaxy A15', 20000)">Add to Cart</button>
+        <a href="phone.html" class="buy-btn">More</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Contact: MP Electrical Store • Phone: 7054215476 • Address: Your City</p>
+    <p>&copy; 2025 MP Electrical Store</p>
+    <p>© 2025 Shweta Rai | All Rights Reserved</p>
+  </footer>
+
+  <script src="elactrical.js"></script>
+</body>
+</html>

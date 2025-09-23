@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  background-color: bisque;
+  font-family: Arial, sans-serif;
+}
+
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #333;
+  padding: 10px 20px;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  align-items: center;
+  margin: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+/* Search bar */
+.search-box {
+  display: flex;
+  align-items: center;
+}
+.search-box input {
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+}
+.search-box button {
+  padding: 6px 10px;
+  border: none;
+  background: orange;
+  color: white;
+  border-radius: 5px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+/* Cart */
+.cart {
+  font-size: 18px;
+  background: #ff5733;
+  padding: 8px 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #fff;
+}
+#cart-count {
+  background: yellow;
+  color: black;
+  padding: 2px 6px;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+/* Hamburger */
+.menu-btn {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Responsive nav */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #333;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 220px;
+    padding: 10px;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+  .menu-btn {
+    display: block;
+  }
+  .search-box {
+    flex-direction: column;
+    width: 100%;
+  }
+  .search-box input, .search-box button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
+
+/* Feedback */
+.feedback {
+  padding: 20px;
+  text-align: center;
+}
+.feedback textarea {
+  width: 100%;
+  height: 120px;
+  padding: 10px;
+}
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #222;
+  color: blueviolet;
+  margin-top: 20px;
+}

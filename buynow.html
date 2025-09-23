@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="buy now.css">
+  <title>M.P Elacttical store</title>
+  </head>
+<body>
+
+<header>
+ <nav class="navbar">
+      
+      <!-- Navbar Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="shop.html">Shopping</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="cart.html" class="cart"> 🛒 <span id="cart-count">0</span></a></li>
+        <li class="search-box">
+          <input type="text" placeholder="Search...">
+          <button>Search</button>
+        </li>
+      </ul>
+
+      <!-- Hamburger Button -->
+      <div class="menu-btn" id="menuBtn">☰</div>
+        <h1>mp elactrical shop</h1>
+    </nav>
+  </header>
+  <main>
+  <div class="container">
+    <header>
+      <div class="logo">MP</div>
+      <div>
+        <h1>Checkout — MP Electrical Store</h1>
+        <div class="small">Secure checkout • Free shipping over ₹999</div>
+      </div>
+    </header>
+    <main class="grid">
+  <!-- Left: Shipping & Payment -->
+  <section class="card">
+    <div id="checkout-area">
+      <h2 style="margin-top:0">Shipping details</h2>
+      <form id="checkout-form">
+        <div class="row" style="margin-bottom:12px">
+          <div style="flex:1">
+            <label for="name">Full name</label>
+            <input id="name" type="text" placeholder="full name" required />
+          </div>
+          <div style="width:140px">
+            <label for="qty">Qty</label>
+            <select id="qty">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="margin-bottom:12px">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="example@mail.com" required />
+        </div>
+
+        <div style="margin-bottom:12px">
+          <label for="phone">Phone</label>
+          <input id="phone" type="tel" placeholder="+91 98765 43210" required />
+        </div>
+
+        <div style="margin-bottom:12px">
+          <label for="address">Address</label>
+          <input id="address" type="text" placeholder="Street, area, landmark" required />
+        </div>
+
+        <div class="row" style="margin-bottom:12px">
+          <div style="flex:1">
+            <label for="city">City</label>
+            <input id="city" type="text" placeholder="City" required />
+          </div>
+          <div style="width:120px">
+            <label for="pincode">Pincode</label>
+            <input id="pincode" type="text" placeholder="PIN" required />
+          </div>
+        </div>
+
+        <h3 style="margin-bottom:8px">Payment method</h3>
+        <div style="display:flex;gap:8px;margin-bottom:14px">
+          <label class="small"><input type="radio" name="pay" value="cod" checked /> Cash on Delivery</label>
+          <label class="small"><input type="radio" name="pay" value="upi" /> UPI</label>
+          <label class="small"><input type="radio" name="pay" value="card" /> Card</label>
+        </div>
+
+        <div style="display:flex;gap:10px;align-items:center">
+          <button class="pay-btn" type="submit">Pay ₹<span id="total-amount">1299</span></button>
+        </div>
+
+        <div style="margin-top:10px" class="small">By placing the order you agree to our <a href="#">terms & conditions</a>.</div>
+      </form>
+    </div>
+
+    <div id="success-area" class="success card">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="12" r="10" stroke="url(#g)" stroke-width="1.5"/>
+        <path d="M7 13l3 3 7-8" stroke="url(#g)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+      </svg>
+      <h2>Thank you — Order placed!</h2>
+      <p class="small" id="order-info">We have sent an order confirmation to your email. Your order number is <strong id="order-id">#000123</strong></p>
+      <div style="display:flex;gap:10px;margin-top:16px">
+        <button onclick="window.location.href='index.html'" class="pay-btn" style="background:#111">Back to shop</button>
+        <button onclick="printReceipt()" class="pay-btn" style="background:transparent;color:var(--accent);border:1px solid rgba(6,182,212,0.2);">Print / Save</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Right: Order summary -->
+  <aside class="card summary">
+    <h3>Order summary</h3>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/150" alt="Product" />
+      <div class="meta">
+        <div style="font-weight:700">Wireless Bluetooth Headphones</div>
+        <div class="small">Color: Black • Model: WH-100</div>
+      </div>
+      <div class="price">₹1299</div>
+    </div>
+
+    <div class="totals">
+      <div class="line"><div class="small">Subtotal</div><div>₹1299</div></div>
+      <div class="line"><div class="small">Shipping</div><div>Free</div></div>
+      <div class="line" style="font-weight:700"><div>Total</div><div>₹<span id="right-total">1299</span></div></div>
+    </div>
+
+    <div style="margin-top:14px" class="small">Delivery estimated in 3–5 business days. For urgent delivery contact support.</div>
+  </aside>
+</main>
+
+<footer style="text-align:center;margin-top:18px;opacity:0.9;color:var(--muted)">© MP Electrical Store</footer>
+
+  </div>
+    <script src="elactrical.js"></script> 
+  </body>
+  </html>
